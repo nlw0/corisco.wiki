@@ -1,6 +1,6 @@
 Corisco is a monocular vision method to estimate camera orientation. It is based on edgel extraction, and can analyze images with any camera model --- from images with ideal perspective projection or weak radial distortion to fisheye and equirectangular images. The M-estimation technique is used, and the optimization is carried out with the RANSAC and FilterSQP algorithms.
 
-The doctorate thesis that originated Corisco is available for download, but only in Portuguese language [[thesis page on USP system](http://www.teses.usp.br/teses/disponiveis/3/3141/tde-03072013-154035/pt-br.php)]. This Journal article, in English, also presents the technique: [_Corisco: Robust edgel-based orientation estimation for generic camera models_](http://dx.doi.org/10.1016/j.imavis.2013.10.004), N. L. Werneck and A. H. R. Costa. Journal Image and Vision Computing 31(12), pp. 969-981, 2013.
+The doctorate thesis that originated Corisco is available for download, but only in Portuguese language [[thesis page on USP system](http://www.teses.usp.br/teses/disponiveis/3/3141/tde-03072013-154035/pt-br.php)]. This Journal article, in English, also presents the technique: [_Corisco: Robust edgel-based orientation estimation for generic camera models_](http://dx.doi.org/10.1016/j.imavis.2013.10.004), N. L. Werneck and A. H. R. Costa. Journal Image and Vision Computing 31(12), pp. 969-981, 2013. (also [here](http://nic.hpavc.net/almoxarifado/imavis2013-final.pdf))
 
 _(Observation: this project used to be hosted on code.google, but Github is now the official repo.)_
 
